@@ -13,7 +13,6 @@
 
 <img src="https://img.shields.io/badge/Unit-CSG3101%20Applied%20Project-6A4CE2?style=flat-square" alt="Applied Project"/>
 <img src="https://img.shields.io/badge/Year-2025-6A4CE2?style=flat-square" alt="2025"/>
-<img src="https://img.shields.io/badge/Status-Completed-00A888?style=flat-square" alt="Completed"/>
 <img src="https://img.shields.io/badge/Source%20code-Private-E76624?style=flat-square&logo=github" alt="Source code private"/>
 
 ### Turning fragmented threat intelligence into **explainable, forward-looking** insight on Advanced Persistent Threat activity.
